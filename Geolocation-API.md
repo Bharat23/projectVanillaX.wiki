@@ -19,11 +19,15 @@ var success = function(values) {
 ```
 
 * Create an error callback function (optional)
-`var error = function(err) {
+```
+var error = function(err) {
    console.log('Error due to: ', err);
-}`
+}
+```
 * Call the function
-`x_getCurrentLocation(window,success,error)`
+```
+x_getCurrentLocation(window,success,error)
+```
 Window: is the window object of the browser (mandatory)
 success: Success callback function which gives an object of geolocation values (mandatory)
 error: Error callback function which gives a text string of error message due to which geolocation was not fetched (optional)
