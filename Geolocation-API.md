@@ -28,6 +28,6 @@ var error = function(err) {
 ```
 x_getCurrentLocation(window,success,error)
 ```
-Window: is the window object of the browser (mandatory)
-success: Success callback function which gives an object of geolocation values (mandatory)
-error: Error callback function which gives a text string of error message due to which geolocation was not fetched (optional)
+* window: is the window object of the browser (mandatory)
+* success: Success callback function which gives an object of geolocation values (mandatory)
+* error: Error callback function which gives a text string of error message due to which geolocation was not fetched (optional)
