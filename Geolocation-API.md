@@ -9,15 +9,15 @@
 ### Instructions:
 * Call the library from your code
 * Create a success callback function (mandatory)
-`
+```
 var success = function(values) {
     console.log('Latitude',values.latitude);
     console.log('Longitude',values.longitude);
     console.log('Altitude',values.altitude);
     console.log('Accuracy',values.accuracy);
 }
+```
 
-`
 * Create an error callback function (optional)
 `var error = function(err) {
    console.log('Error due to: ', err);
